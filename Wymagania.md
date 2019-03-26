@@ -76,3 +76,12 @@ Gość:
 
 
 ![Diagram przypadków użycia](http://www.plantuml.com/plantuml/svg/bPG_Rjmw4CPxdMAmbRUmN_yGs0Ri0mG9KWSZQYoFI744YW8Z9cdI-0o6Z-4sdNVl5KacR7FZ3NQxrNpVR_vmXxpiFJe_jAOmTEF12pYkRprKx4Xv5blqccs73bleK6ciwRCV3S4iewqD5QYyEAXb-x2v0-n13RrFmPKsJDQlvh2HkgRgwwA--GsdFywVaSHWrRBbtZkSlbAiHOirfQ-vD7MgaTc5HV7I2QnknPE1G6NFdlx3hbjzBm2Uovp2IPGILOHEj3IqVaTP2ImfXjMalXU53sUJ-tOgB8uHog4QhHxMy3_GDq-s-XVLIMcurqo0se_1JWUc-32qbYgo7K5yGASO8Hr1ZhzEWqRgeSac77nuUdGHj5Wlax8RWTEpSpY12Ys1z59A8BZwzEKQvX9ibHagsaTHYsnoNtxMQOmmbank2JuzDg-zz_k06pRU3SqK13zsJC_gS1mPc8nU3ZlXjCFdRQK4AMdWpRsY1cBLREutTuUGBNc7szz75Qb4GmJH5W_1Z5HFZq7Z1UJkJ5YSr-XQ2GGMEsaEcligZj0Yb6Yqs8iZ21MniQmpf9YWxAvFTaUHN43LOFexbZLRl-CCAjBsmJ8rVIHuuMYzD-lGfDPcosuiBMi-m-xMOhVzXPkxvDtDa7btnNJBNIID4QIpq-giNwvd0Nj7d_hFdpHutOm-ZhtNd8qFVm4pyT6Xac1PZKlMnPM_fRDfBajx32cDjABUUjBZEujNPCUbTSwKucTnIROQMlC7)
+
+## Wymagania niefunkcjonalne
+1. System powinien być intuicyjny w użyciu, użytkownik po 15 minutach powinien wiedzieć jak korzystać ze wszystkich dostępnych funkcjonalności.
+1. System powinien spełniać wymogi obowiązujących ustaw o ochronie danych osobowych.
+1. Autoryzacja użytkownika w systemie wymaga podania hasła składającego się z minimum 8 znaków różnego rodzaju, wymagane jest, aby zawierało ono co najmniej jedną dużą literę oraz jeden znak specjalny.
+1. System powinien być dostępny przez dowolną przeglądarkę internetową.
+1. Aplikacja mobilna powinna być dostępna dla urządzeń z Androidem.
+1. System powinien być dostępny w języku polskim.
+1. System nie powinien być narażony na utratę danych w czasie awarii.
