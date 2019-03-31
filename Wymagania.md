@@ -66,7 +66,6 @@ Gość:
 1. Przeglądanie aktualnych rezerwacji i obłożenia pokoi
 1. Przeglądanie historii rezerwacji
 1. Dokonanie płatności
-1. Wydrukowanie/przesłanie rachunku za pobyt
 1. Wysłanie formularza kontaktowego
 1. Wysłanie wiadomości e-mail potwierdzającej dokonanie rezerwacji
 
