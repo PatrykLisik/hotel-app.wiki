@@ -87,4 +87,6 @@ Gość:
 1. System powinien być dostępny w języku polskim.
 1. System nie powinien być narażony na utratę danych w czasie awarii.
 
+## Diagram komponentów
+
 ![Diagram komponentów](http://www.plantuml.com/plantuml/svg/POun3i8m54FtVmgh6qDx15JOc1ch3ARzGDeqL4bG18YxWm1L0ZPRzhDSnyIGpgEJYUt0WwBOQiWQmCdPWMrl2zm4QDQy4XtzfJqQb1kVDEorZmBC6ekoUTD6xYBDwZD1ZAUTTPv6NhcDo3aR-NAegYLc_9_zATJgk-Vj1m00)
