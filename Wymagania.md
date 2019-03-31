@@ -74,6 +74,7 @@ Gość:
 1. Wysłanie formularza kontaktowego
 1. Wysłanie wiadomości e-mail potwierdzającej dokonanie rezerwacji
 
+##Diagram przypadków użycia
 
 ![Diagram przypadków użycia](http://www.plantuml.com/plantuml/svg/bPG_Rjmw4CPxdMAmbRUmN_yGs0Ri0mG9KWSZQYoFI744YW8Z9cdI-0o6Z-4sdNVl5KacR7FZ3NQxrNpVR_vmXxpiFJe_jAOmTEF12pYkRprKx4Xv5blqccs73bleK6ciwRCV3S4iewqD5QYyEAXb-x2v0-n13RrFmPKsJDQlvh2HkgRgwwA--GsdFywVaSHWrRBbtZkSlbAiHOirfQ-vD7MgaTc5HV7I2QnknPE1G6NFdlx3hbjzBm2Uovp2IPGILOHEj3IqVaTP2ImfXjMalXU53sUJ-tOgB8uHog4QhHxMy3_GDq-s-XVLIMcurqo0se_1JWUc-32qbYgo7K5yGASO8Hr1ZhzEWqRgeSac77nuUdGHj5Wlax8RWTEpSpY12Ys1z59A8BZwzEKQvX9ibHagsaTHYsnoNtxMQOmmbank2JuzDg-zz_k06pRU3SqK13zsJC_gS1mPc8nU3ZlXjCFdRQK4AMdWpRsY1cBLREutTuUGBNc7szz75Qb4GmJH5W_1Z5HFZq7Z1UJkJ5YSr-XQ2GGMEsaEcligZj0Yb6Yqs8iZ21MniQmpf9YWxAvFTaUHN43LOFexbZLRl-CCAjBsmJ8rVIHuuMYzD-lGfDPcosuiBMi-m-xMOhVzXPkxvDtDa7btnNJBNIID4QIpq-giNwvd0Nj7d_hFdpHutOm-ZhtNd8qFVm4pyT6Xac1PZKlMnPM_fRDfBajx32cDjABUUjBZEujNPCUbTSwKucTnIROQMlC7)
 
@@ -85,3 +86,7 @@ Gość:
 1. Aplikacja mobilna powinna być dostępna dla urządzeń z Androidem.
 1. System powinien być dostępny w języku polskim.
 1. System nie powinien być narażony na utratę danych w czasie awarii.
+
+
+![Diagram komponentów]
+(http://www.plantuml.com/plantuml/svg/POun3i8m54FtVmgh6qDx15JOc1ch3ARzGDeqL4bG18YxWm1L0ZPRzhDSnyIGpgEJYUt0WwBOQiWQmCdPWMrl2zm4QDQy4XtzfJqQb1kVDEorZmBC6ekoUTD6xYBDwZD1ZAUTTPv6NhcDo3aR-NAegYLc_9_zATJgk-Vj1m00)
