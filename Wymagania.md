@@ -85,6 +85,7 @@ Gość:
 ## Diagramy czynności
 
 1. Rejestracja nowego użytkownika
+
 ![Diagram czynności](http://www.plantuml.com/plantuml/svg/ZP8nJZCn48LxdsBaAlcbNE4d4WXHHhH0CMITPBARcSXsPAqH3RVW7BHqa7jX9sGjfuYerfhtlhTFcfawZzRlDftQfYzv4WPzRzR6UOlpDG9BC4k1tVwpzwq4fXRrYnhz6yDayX_qhTZDhaCRmGuGQNNGPjBW6cX3t-zQqG96CzbQ3Dp38b7euP4Rv7w-kXg3NndEr8F7zkc4CiP0hXMj0Fx20vmdTB8apZWS4wvZ3rl9L88F8f3pJAbx6WHunaYcnC7bHDCvKrmfPN2jqEtVH0zYdWV_zM5Z9Gszxl8G8IwbuVh_TOURt9rCjGve9FVkTGNa3PL1QNgfRR5pGmjLFNyJ2dg-efFrO2oswWYE3gLUrJGzqzNz0000)
 
 2. Pracownicy
