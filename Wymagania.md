@@ -85,8 +85,9 @@ Gość:
 1. System powinien być dostępny w języku polskim.
 1. System nie powinien być narażony na utratę danych w czasie awarii.
 
-##Diagramy czynności
+## Diagramy czynności
 1. Rezerwacja pokoju 
+
 ![Diagram czynności 1](http://www.plantuml.com/plantuml/svg/VP1FIaCn4CRtSufXLYgyAzI25n0tWdyMiMzUEtrfKf898H4tGa_a4QptCWOLTD7L3CFl-_Y-MKOrGTFEmhvDKV4EwOOhXsnMMuDxF_jjecSukpZ7OLWWtPQdO9mmAeUTk8HPQj52038XNTM2yNZ0xArZV71TpvU4kc47Y8FbIOV5VJDuFEN5Dl8Ntb0rSqElG-MrFHx6pbk9Mdeu8S3VOEzluIVnl-leHwEppsMrmHG_NjFwcw0x4tfTdxlpNtbh3Un6cU05bcrfZ_e4)
 
 ## Diagram komponentów
