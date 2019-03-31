@@ -61,7 +61,6 @@ Gość:
 1. Dodawanie i usuwanie pokoi z bazy
 1. Dodawanie i edycja cen pokoi
 1. Edytowanie parametrów pokoi
-1. Modyfikowanie akcji promocyjnych
 1. Dodawanie i anulowanie rezerwacji
 1. Modyfikowanie rezerwacji
 1. Przeglądanie aktualnych rezerwacji i obłożenia pokoi
