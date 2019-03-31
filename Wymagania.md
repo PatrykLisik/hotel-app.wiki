@@ -31,8 +31,6 @@ Administrator:
 * edytuje parametr pokoi w bazie.
 
 Manager:  
-* tworzy i usuwa akcje promocyjne,  
-* edytuje akcje promocyjne,  
 * wprowadza i edytuje ceny pokoi.  
  
 Recepcjonista:  
