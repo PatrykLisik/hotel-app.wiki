@@ -67,7 +67,6 @@ Gość:
 1. Przeglądanie historii rezerwacji
 1. Dokonanie płatności
 1. Wysłanie formularza kontaktowego
-1. Wysłanie wiadomości e-mail potwierdzającej dokonanie rezerwacji
 
 ## Diagram przypadków użycia
 
